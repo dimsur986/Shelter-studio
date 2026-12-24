@@ -1,0 +1,147 @@
+SHELTER STUDIO 1.0
+Panduan desain dan prototipe tenda trekking pole
+
+MEMULAI
+Ekstrak paket dan buka Shelter-Studio-V1.0.html dengan peramban modern.
+Aplikasi berjalan tanpa koneksi internet. Jika pratinjau berkas ponsel
+tidak menjalankan JavaScript, buka berkas HTML di peramban.
+
+Proyek → Buka proyek JSON memuat salah satu contoh. Aplikasi menyimpan
+satu desain aktif di penyimpanan lokal jika browser mengizinkan.
+Salin proyek melalui Proyek → Simpan proyek JSON sebelum berganti
+perangkat, memindah file, atau memuat desain lain. Riwayat urungkan
+dan ulangi hanya berlaku selama sesi. Format JSON ini khusus Shelter
+Studio. Proyek Pack Studio memakai format yang berbeda.
+
+1   DESAIN
+Pilih 1 atau 2 orang. Mengganti model atau kapasitas memuat ukuran
+awal model. Periksa kembali nama, dimensi, bahan dan aksesori.
+Klik pensil untuk mengganti nama. Ubah ukuran dengan penggeser atau
+ketik langsung, lalu tekan Tab atau sentuh di luar kotak.
+Seret objek untuk memutar tampilan. Gunakan roda mouse atau + dan −
+untuk zoom. Pada layar penuh, tekan tombol layar penuh lagi atau Esc.
+Tekan 3D untuk kembali ke sudut awal. Ukuran panjang, lebar, dan tinggi
+berturut-turut mengikuti sumbu X, Z, dan Y dalam cm. Model 3D memakai
+proyeksi ortografis. Lipatan, penguat dan bayangan adalah ilustrasi.
+
+Aruna • A-frame
+Dua tiang tegak di ujung bubungan. Dimensi utama mengecualikan dua
+teras. Panjang keseluruhan di garis tengah sama dengan panjang utama
+ditambah dua kali kedalaman teras, belum termasuk tali. Satu pintu
+beritsleting di depan. Aktifkan inner opsional di Lantai & inner.
+Titik tertinggi inner harus di bawah bubungan. Sediakan ruang untuk
+penggantung serta jarak antara mesh dan flysheet.
+
+Puncak • Piramida
+Satu tiang di tengah dengan satu pintu di sisi pendek depan. Tinggi
+awal 160 cm mungkin memerlukan ekstensi. Periksa kekuatan dan rentang
+tiang. Model 1P menempatkan satu bak di satu sisi tiang. Model 2P
+memakai dua bak. Lebar total bak 2P termasuk celah tengah 8 cm.
+Ukuran per bak 2P = (lebar total alas − 8) / 2. Pastikan ujung
+trekking pole tidak menembus kain atau bergeser.
+
+Langit • Tarp
+Dua bidang persegi panjang membentuk atap terbuka dengan dua tiang
+dan enam pasak. Preset memakai dua panel yang dijahit pada bubungan.
+Lantai lepas dapat diaktifkan. Tapak adalah proyeksi atap ke tanah.
+
+2   RUANG
+Atur tinggi, lebar bahu, tinggi duduk dari permukaan matras, insulasi
+dan tebal matras. Periksa Tidur dan Duduk secara terpisah. Lihat juga
+tampak Depan dan Atas. Angka negatif menyatakan benturan pada model.
+Ukuran 2P memakai dua pengguna identik. Gambar orang bersifat skematis.
+Untuk simulasi fisik, uji kedua pengguna beserta perlengkapan sebenarnya.
+
+Pada ketinggian y, fraksi lebar yang tersedia adalah
+  t = (tinggi puncak − y) / (tinggi puncak − jarak dari tanah)
+dengan hasil dibatasi ke 0–1. Lebar penampang = lebar tapak × t.
+Panjang piramida pada y = panjang tapak × t. Untuk A-frame dan tarp
+panjang utama tetap. Teras dikecualikan. Lantai atau mesh aktif dapat
+membatasi ruang lebih lanjut. Tinggi cek tidur = tebal matras + 24 cm
++ insulasi. Panjang tidur = tinggi pengguna + dua kali insulasi.
+Jarak ujung dihitung dengan asumsi tubuh di tengah. Saat duduk,
+kepala diperkirakan selebar 20 cm tepat di atas sumbu masing-masing
+matras. Dua pengguna bisa muat tidur, tetapi tidak bisa duduk tegak
+bersebelahan di posisi yang sama. Uji juga ruang untuk bahu dan gerak.
+
+3   POLA
+Pola berasal dari bidang datar dengan tepi lurus. Semua perpotongan
+garis kampuh dihitung dari jarak tegak lurus masing-masing tepi.
+Garis putus-putus menunjukkan garis jadi untuk jahitan atau lipatan.
+Garis utuh adalah batas potong, sudah termasuk kampuh, kelim atau
+tambahan ritsleting. Periksa lebar aktual pita ritsleting dan cara
+melipat sebelum mengandalkan pola. Jangan menambahkan kampuh dua kali.
+
+Daftar panel mengikuti pilihan konstruksi. Lembar Pola memuat tabel
+nomor tepi. Cocokkan panjang pada garis jadi, bukan tepi potong.
+Setiap kode dicetak satu kali. Gandakan sesuai jumlah. Pertahankan
+arah A dan B pada muka kain yang sama agar membentuk pasangan cermin.
+Arah memanjang pada pola standar sejajar arah panjang rol (sumbu
+vertikal tampilan pola), kecuali bila fitur rotasi mengubah penempatan.
+
+Urutan prototipe
+• A-frame dan tarp memakai dua atap P01 yang bertemu di tepi 4.
+  Jika atap terlalu lebar, aplikasi dapat membaginya menjadi P01a dan
+  P01b. Jahit tepi 2 P01a ke tepi 4 P01b. Pertemukan P01a di bubungan.
+  Pada Aruna, pasang rit P02a dan P02b pada tepi 2. Jahit pasangan
+  P03 di tepi 2. Tepi 3 panel ujung menyambung ke sisi miring atap.
+• Piramida memakai empat pasang segitiga. Pertemukan tepi 3 setiap
+  pasangan, pasang rit pada P02, lalu hubungkan tepi 2 di sudut.
+  Tepi 1 membentuk kelim bawah. Cocokkan titik puncak sebelum dijahit.
+• Potongan P04 membentuk dasar. Jika terbelah, sambung dua tepi 4
+  menjadi alas utuh. Tepi 2 P05 dan P06 bertemu alas. Satukan sisi
+  pendek di sudut, lalu kelim tepi 4 atau sambungkan ke mesh.
+• P07 membentuk atap inner. Pasang rit P08 dan jahit P09 pada sisi
+  tegak. Sambungkan sisi miring ke P07. Sambung bawah inner ke bak
+  atau langsung ke alas datar. Rancang penggantung sesuai bahan asli.
+• P10 adalah blanko penguat yang dipangkas saat uji pasang. Tentukan
+  ukuran akhir, jumlah lapisan, loop, pelindung ujung tiang, penahan
+  pintu, dan metode kedap air berdasarkan bahan serta hasil uji.
+  Jahit penguat dan titik tarik sebelum menutup sambungan yang sulit
+  dijangkau. Beri tanda tengah tiap sisi secara manual pada garis jadi.
+
+4   BERKAS PRODUKSI
+PDF tinjauan menunjukkan bentuk dan ukuran, satu halaman per kode.
+PDF 1:1 memakai A4 potret. Cetak satu lembar dahulu dengan skala 100%
+atau Actual size. Matikan Fit to page. Ukur garis 50 mm. Ukur juga
+jarak tanda silang horizontal 180 mm dan vertikal 245 mm. Jika meleset,
+koreksi setelan printer sebelum meneruskan. Tiap kode diawali peta.
+Kotak putih tanpa garis sengaja tidak dicetak. Susun lembar berdasarkan
+baris dan kolom. Sejajarkan tanda +, bukan tepi kertas. Ada perpanjangan
+garis 3 mm di luar bingkai. Sambung lembar di atas kertas dasar.
+Untuk menghemat kertas, unduh satu kode saja dari tab Pola.
+
+SVG memakai ukuran fisik mm. Periksa skala setelah impor ke editor.
+DXF memakai mm dengan layer CUT_kode dan SEW_kode. Hanya CUT untuk
+garis potong. Periksa ulang satuan dan ukuran sebelum digunakan di CAD.
+SVG/DXF dari Ekspor memuat satu salinan per jenis. Dari tab Bahan,
+SVG rol dan DXF rol memuat seluruh salinan untuk satu bahan.
+CSV memakai pemisah titik koma dan desimal koma.
+
+5   BAHAN
+Masukkan gramasi, harga rupiah per meter lari, dan lebar efektif setelah
+mengurangi tepi kain yang tidak dipakai. Angka awal merupakan contoh.
+Pilih bahan per kelompok. Mengganti kain akan mengisi kembali gramasi,
+harga dan lebar. Pada rol standar, putar balik 180° diizinkan dan rotasi
+90° tidak diizinkan. Matikan rotasi untuk bahan bermotif searah.
+Penataan mencari susunan hemat dengan mencoba beberapa urutan dan
+kontur cembung. Hasil tidak dijamin optimum. Potongan yang tidak muat
+menonaktifkan ekspor rol terkait dan estimasi total biaya.
+
+Berat kain = luas potong dalam m² × gramasi. Bobot tidak mencakup sisa
+rol. Biaya kain memakai panjang beli dengan cadangan, dibulatkan ke atas
+ke sentimeter. Sesuaikan dengan satuan pembelian toko. Berat aksesori
+memakai jumlah atau panjang tiap komponen. Tiang dikecualikan secara
+default. Aktifkan lewat Bahan → Aksesori & harga. Masukkan penggantung,
+kantong, pita, ekstensi, pengikat, sealer, pengunci, serta komponen
+tambahan dalam Lainnya. Tenaga kerja dan pengiriman tidak dihitung.
+Panjang tali dihitung dari titik tarik ke patok di tanah datar ditambah
+cadangan tiap tali. Tabel pasak menunjukkan posisi ideal. Sesuaikan
+panjang di lapangan berdasarkan tanah, simpul dan perangkat pengatur.
+
+BATAS PENGGUNAAN
+Prototipe ini belum menguji tegangan, kelengkungan catenary, angin,
+hujan, salju, ventilasi, kondensasi, regangan basah atau kekuatan jahitan.
+Ukuran, harga dan bobot merupakan estimasi. Lakukan uji skala kecil,
+uji kain dan sambungan, kemudian uji tenda di tempat aman sebelum dipakai.
+Jangan gunakan kompor atau sumber api di dalam tenda atau teras.
